@@ -1,0 +1,95 @@
+<section id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Puntos de entrada</span>
+        <h2>Servicios</h2>
+      </div>
+      <p style="max-width:32ch;opacity:.7;font-size:.9375rem">
+        Puntos de entrada al mismo ciclo de vida del producto, adaptados a
+        diferentes necesidades.
+      </p>
+    </div>
+
+    <div class="service-row">
+      <span class="service-num">01</span>
+      <div class="service-name">
+        <h3>Sitios web empresariales</h3>
+        <p>
+          Sitios multipágina para profesionales y negocios que necesitan una
+          presencia online estructurada.
+        </p>
+      </div>
+    </div>
+    <div class="service-row">
+      <span class="service-num">02</span>
+      <div class="service-name">
+        <h3>Landing pages</h3>
+        <p>
+          Páginas enfocadas en conversión para lanzar productos, promocionar
+          servicios o validar ideas.
+        </p>
+      </div>
+    </div>
+    <div class="service-row">
+      <span class="service-num">03</span>
+      <div class="service-name">
+        <h3>Desarrollo de MVP</h3>
+        <p>
+          Creación integral de un primer producto funcional: definición, diseño
+          UX/UI, desarrollo y despliegue.
+        </p>
+      </div>
+    </div>
+    <div class="service-row">
+      <span class="service-num">04</span>
+      <div class="service-name">
+        <h3>Escalado de producto</h3>
+        <p>
+          Evolución post-lanzamiento: expansión de funcionalidades, optimización
+          y maduración del producto.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #servicios {
+    padding: var(--space-12) 0;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .service-row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: var(--space-6);
+    align-items: baseline;
+    padding: var(--space-6) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .service-row:last-child {
+    border-bottom: 1px solid var(--color-border);
+  }
+  .service-num {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    font-weight: 700;
+  }
+  .service-name h3 {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-1);
+  }
+  .service-name p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    max-width: 52ch;
+  }
+  @media (max-width: 860px) {
+    .service-row {
+      grid-template-columns: 36px 1fr;
+    }
+  }
+</style>

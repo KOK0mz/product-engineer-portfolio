@@ -1,0 +1,52 @@
+<footer id="footer">
+  <div class="container">
+    <p class="copyright">&copy; 2026 Rodrigo Bohorquez — Product Engineer</p>
+    <div class="links">
+      <a href="mailto:hola@rodrigobohorquez.com">Correo</a>
+      <a
+        href="https://github.com/rbohorquez"
+        target="_blank"
+        rel="noopener noreferrer">GitHub</a
+      >
+      <a
+        href="https://linkedin.com/in/rbohorquez"
+        target="_blank"
+        rel="noopener noreferrer">LinkedIn</a
+      >
+    </div>
+  </div>
+</footer>
+
+<style>
+  #footer {
+    padding: var(--space-8) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  #footer .container {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+  .copyright {
+    opacity: 0.55;
+    font-size: 0.8125rem;
+  }
+  .links {
+    gap: var(--space-6);
+    display: flex;
+  }
+  .links a {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    opacity: 0.65;
+    transition: opacity 0.2s;
+  }
+  .links a:hover {
+    opacity: 1;
+    color: var(--color-jade-accessible);
+  }
+
+
+</style>

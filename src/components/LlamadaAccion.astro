@@ -1,0 +1,66 @@
+<section id="llamada-accion">
+  <div class="container">
+    <div class="cta-grid">
+      <div>
+        <span class="eyebrow" style="display:block;margin-bottom:var(--space-4)"
+          >Empecemos</span
+        >
+        <h2>Construyamos algo que la gente realmente use.</h2>
+        <p class="lede">
+          Ya sea que estés validando una idea, mejorando tu presencia digital o
+          escalando un producto existente, puedo ayudarte a convertirlo en un
+          producto digital funcional.
+        </p>
+        <a href="mailto:hola@rodrigobohorquez.com" class="btn btn-primary"
+          >Conversemos</a
+        >
+      </div>
+      <div id="footer-scene"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #llamada-accion {
+    padding: var(--space-12) 0;
+  }
+
+  .cta-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: var(--space-9);
+    align-items: center;
+  }
+
+  #llamada-accion h2 {
+    font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+    max-width: 16ch;
+    margin-bottom: var(--space-6);
+  }
+
+  #llamada-accion .lede {
+    font-size: 1.0625rem;
+    opacity: 0.75;
+    line-height: 1.75;
+    max-width: 44ch;
+    margin-bottom: var(--space-8);
+  }
+
+  #footer-scene {
+    background: linear-gradient(
+      160deg,
+      rgba(0, 133, 106, 0.14),
+      rgba(240, 122, 90, 0.14)
+    );
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    width: 100%;
+    height: 220px;
+  }
+
+  @media (max-width: 860px) {
+    .cta-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

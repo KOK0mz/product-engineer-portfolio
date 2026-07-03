@@ -1,0 +1,296 @@
+<section id="caso-de-estudio">
+  <div class="container">
+    <div class="cs-intro">
+      <span class="eyebrow">Caso de estudio</span>
+      <h2
+        style="font-size:clamp(1.6rem,2.6vw,2.1rem);margin-top:var(--space-3)"
+      >
+        De una idea a un producto en uso
+      </h2>
+      <p>
+        Cómo una idea se convirtió en un producto digital funcional, desde la
+        estrategia hasta la evolución continua.
+      </p>
+    </div>
+
+    <div class="cs-layout">
+      <div class="cs-steps">
+        <div class="cs-step" data-stage="1">
+          <span class="cs-step-num">01</span>
+          <div>
+            <span class="cs-tag">Estrategia</span>
+            <h3>Definición del problema</h3>
+            <p>
+              Product thinking, restricciones y objetivos claros. Ideación con
+              Excalidraw para visualizar la solución antes de escribir código.
+            </p>
+            <span class="cs-tool">Excalidraw</span>
+            <!-- Reemplazar por captura o clip corto real de la sesión de Excalidraw -->
+            <div class="cs-media media-frame">
+              <div class="media-frame-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="media-frame-body">
+                Captura o clip: sesión de Excalidraw
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-step" data-stage="2">
+          <span class="cs-step-num">02</span>
+          <div>
+            <span class="cs-tag">Diseño</span>
+            <h3>Estructura e interfaz</h3>
+            <p>
+              Decisiones de UX, layout de interfaz y diseño visual en Figma. La
+              estructura se convierte en interfaz.
+            </p>
+            <span class="cs-tool">Figma</span>
+            <!-- Reemplazar por captura o clip corto real de los componentes en Figma -->
+            <div class="cs-media media-frame">
+              <div class="media-frame-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="media-frame-body">
+                Captura o clip: componentes en Figma
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-step" data-stage="3">
+          <span class="cs-step-num">03</span>
+          <div>
+            <span class="cs-tag">Build de validación</span>
+            <h3>Primera versión funcional</h3>
+            <p>
+              Enfoque en usabilidad y validación, no en completitud. El producto
+              cobra vida para probar las hipótesis iniciales.
+            </p>
+            <!-- Reemplazar por video corto real del MVP en uso -->
+            <div class="cs-media media-frame">
+              <div class="media-frame-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="media-frame-body">
+                Video: build de validación en uso
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-step" data-stage="4">
+          <span class="cs-step-num">04</span>
+          <div>
+            <span class="cs-tag">Evolución</span>
+            <h3>MVP → producto refinado</h3>
+            <p>
+              Mejoras basadas en uso real, refinamiento e iteración. El producto
+              madura con retroalimentación genuina.
+            </p>
+            <!-- Reemplazar por video corto real del producto actual en uso -->
+            <div class="cs-media media-frame">
+              <div class="media-frame-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="media-frame-body">Video: producto actual en uso</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-scene-wrap">
+        <div id="case-study-scene"></div>
+      </div>
+    </div>
+
+    <div class="artifact">
+      <p class="artifact-label">Artefacto adicional</p>
+      <h3>Landing page de marketing</h3>
+      <p>
+        Página de aterrizaje del mismo producto, diseñada para conversión en
+        contexto de negocio.
+      </p>
+      <!-- Reemplazar por una captura real o video corto de la landing al portar a Astro -->
+      <div class="media-frame">
+        <div class="media-frame-bar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="media-frame-body">
+          Captura o video corto de la landing page
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #caso-de-estudio {
+    padding: var(--space-12) 0;
+  }
+  .cs-intro {
+    max-width: 640px;
+    margin-bottom: var(--space-11);
+  }
+  .cs-intro p {
+    font-size: 1.0625rem;
+    opacity: 0.75;
+    line-height: 1.7;
+    margin-top: var(--space-3);
+  }
+  .cs-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+  .cs-steps {
+    display: flex;
+    flex-direction: column;
+  }
+  .cs-step {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: var(--space-5);
+    padding: var(--space-7) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .cs-step:last-child {
+    border-bottom: 1px solid var(--color-border);
+  }
+  .cs-step-num {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-border);
+    line-height: 1.3;
+  }
+  .cs-tag {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-jade-accessible);
+    font-size: 0.75rem;
+    display: block;
+    margin-bottom: var(--space-2);
+  }
+  .cs-step h3 {
+    font-size: 1.2rem;
+    margin-bottom: var(--space-2);
+  }
+  .cs-step p {
+    font-size: 0.9375rem;
+    opacity: 0.75;
+    line-height: 1.65;
+    max-width: 42ch;
+  }
+  .cs-tool {
+    display: inline-block;
+    margin-top: var(--space-3);
+    padding: var(--space-1) var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+  }
+  /* Reusable "browser chrome" media frame — used for real screenshots/clips.
+   No JS needed: each lives inline under its own step, so it reveals itself
+   naturally as that step scrolls into view. Only #case-study-scene (the
+   abstract, symbolic scene) needs the IntersectionObserver/data-stage sync. */
+  .media-frame {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .media-frame-bar {
+    display: flex;
+    gap: 6px;
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .media-frame-bar span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-border);
+  }
+  .media-frame-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 133, 106, 0.08),
+      rgba(240, 122, 90, 0.08)
+    );
+    font-family: var(--font-heading);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    text-align: center;
+    padding: var(--space-4);
+  }
+  .cs-media {
+    margin-top: var(--space-5);
+  }
+  .cs-media .media-frame-body {
+    height: 190px;
+  }
+  #case-study-scene {
+    background: linear-gradient(
+      120deg,
+      rgba(0, 133, 106, 0.12),
+      rgba(240, 122, 90, 0.12)
+    );
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    width: 100%;
+    height: min(60vh, 460px);
+    position: relative;
+  }
+  .artifact {
+    margin-top: var(--space-11);
+    padding-top: var(--space-9);
+    border-top: 1px solid var(--color-border);
+  }
+  .artifact-label {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-salmon-accessible);
+    font-size: 0.7rem;
+    margin-bottom: var(--space-2);
+  }
+  .artifact h3 {
+    font-size: 1.3rem;
+    margin-bottom: var(--space-2);
+  }
+  .artifact p {
+    font-size: 0.9375rem;
+    opacity: 0.75;
+    max-width: 52ch;
+  }
+  .artifact .media-frame {
+    margin-top: var(--space-6);
+  }
+  .artifact .media-frame-body {
+    height: 340px;
+  }
+  @media (max-width: 860px) {
+    .cs-layout {
+      grid-template-columns: 1fr;
+    }
+    .cs-scene-wrap {
+      position: static;
+      order: -1;
+      margin-bottom: var(--space-7);
+    }
+    #case-study-scene {
+      height: 220px;
+    }
+  }
+</style>

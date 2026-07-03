@@ -9,8 +9,11 @@ A professional role defined by treating every project as a product lifecycle —
 _Avoid_: Freelancer, developer for hire, coder
 
 **Value Proposition**:
-I build digital products for businesses, professionals and early-stage ideas. From websites to MVPs and scalable web applications, I help turn ideas into functional products that can launch and grow.
-_Avoid_: I write code, I develop software
+Construyo productos digitales, no solo sitios web.
+_Avoid_: I write code, I develop software, Freelancer, developer for hire
+
+**Supporting Statement**:
+De sitios web a MVPs y aplicaciones escalables, ayudo a convertir ideas en productos funcionales que pueden lanzarse y crecer. Used alongside the Value Proposition to expand on what "productos digitales" means for different client types.
 
 **Hero**:
 The top section of the site that communicates the Value Proposition immediately and without jargon.

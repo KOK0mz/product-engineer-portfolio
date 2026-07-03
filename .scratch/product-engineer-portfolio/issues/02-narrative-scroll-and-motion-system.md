@@ -19,7 +19,7 @@ Hover effects: interactive elements (CTAs, cards) scale subtly (1.02–1.05) on 
 
 Sticky header that tracks active section. Anchor links smooth-scroll to target sections.
 
-**State ownership**: This slice is the single source of truth for narrative state. It owns scroll-driven state transitions and broadcasts state changes that Slice 2 (Three.js) consumes. The scroll system must not assume Three.js is present — it publishes state unconditionally; Three.js subscribes.
+**State ownership**: This issue is the single source of truth for narrative state. It owns scroll-driven state transitions and broadcasts state changes that Issue #3 (Three.js) consumes. The scroll system must not assume Three.js is present — it publishes state unconditionally; Three.js subscribes.
 
 Motion must degrade gracefully on reduced-motion OS settings (`prefers-reduced-motion`). All transitions must work without causing layout shift (CLS).
 

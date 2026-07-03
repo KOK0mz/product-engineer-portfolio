@@ -1,0 +1,118 @@
+<section id="por-que-trabajar">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">La diferencia</span>
+        <h2>Por qué trabajar conmigo</h2>
+      </div>
+    </div>
+    <div class="comparison">
+      <div class="approach traditional">
+        <h3>Freelancer típico</h3>
+        <ul>
+          <li>Recibe tareas</li>
+          <li>Ejecuta el alcance definido</li>
+          <li>Entrega el output</li>
+          <li>Se desconecta</li>
+        </ul>
+      </div>
+      <div class="approach product">
+        <h3>Enfoque Product Engineer</h3>
+        <ul>
+          <li>Entiende el contexto del negocio</li>
+          <li>Colabora en decisiones de producto</li>
+          <li>Construye de forma iterativa</li>
+          <li>Se enfoca en el éxito a largo plazo</li>
+          <li>Apoya la evolución tras el lanzamiento</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #por-que-trabajar {
+    padding: var(--space-12) 0;
+  }
+
+  .comparison {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .approach {
+    padding: var(--space-9) var(--space-8);
+  }
+
+  .traditional {
+    background: var(--color-bg);
+    color: var(--color-text-muted);
+    border-right: 1px solid var(--color-border);
+  }
+
+  .traditional h3 {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+    margin-bottom: var(--space-6);
+    font-weight: 500;
+  }
+
+  .product {
+    background: var(--color-surface);
+  }
+
+  .product h3 {
+    color: var(--color-text-primary);
+    font-size: 1.5rem;
+    margin-bottom: var(--space-6);
+  }
+
+  .approach ul {
+    list-style: none;
+  }
+
+  .approach li {
+    padding-left: var(--space-6);
+    margin-bottom: var(--space-4);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    position: relative;
+  }
+
+  .traditional li {
+    font-size: 0.875rem;
+  }
+
+  .traditional li::before {
+    content: "–";
+    position: absolute;
+    left: 0;
+    color: var(--color-text-muted);
+  }
+
+  .product li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-jade);
+    font-weight: 700;
+  }
+
+  .product li {
+    font-weight: 500;
+  }
+
+  @media (max-width: 860px) {
+    .comparison {
+      grid-template-columns: 1fr;
+    }
+    .traditional {
+      border-right: none;
+      border-bottom: 1px solid var(--color-border);
+    }
+  }
+</style>

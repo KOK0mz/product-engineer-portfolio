@@ -1,0 +1,65 @@
+<nav>
+  <a href="#hero" class="logo">Rodrigo Bohorquez</a>
+  <ul>
+    <li><a href="#filosofia">Filosofía</a></li>
+    <li><a href="#como-trabajo">Cómo trabajo</a></li>
+    <li><a href="#caso-de-estudio">Caso de estudio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#por-que-trabajar">Por qué trabajar conmigo</a></li>
+    <li><a href="#llamada-accion">Contacto</a></li>
+  </ul>
+</nav>
+
+<style>
+  nav {
+    padding: var(--space-5) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+  }
+
+  .logo {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    letter-spacing: -0.02em;
+    font-size: 1.05rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .logo::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-jade);
+    display: inline-block;
+  }
+
+  nav ul {
+    gap: var(--space-7);
+    list-style: none;
+    display: flex;
+  }
+
+  nav a {
+    color: var(--color-text-primary);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+  }
+
+  nav a:hover {
+    opacity: 1;
+  }
+
+  @media (max-width: 860px) {
+    nav ul {
+      display: none;
+    }
+  }
+</style>

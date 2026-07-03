@@ -14,7 +14,7 @@ Add three isolated Three.js canvases that mount into the containers prepared by 
 
 Add Three.js as a dependency. Each scene must have a fallback for WebGL-unavailable environments (graceful degradation, not a broken visual). Target 60 FPS with low-poly/abstract geometry and minimal particle usage.
 
-**State ownership**: Slice 3 (Narrative Scroll & Motion System) is the single source of truth for scroll-driven narrative state. Three.js scenes must react to state changes broadcast by the scroll system — they must not independently manage, derive, or compete with scroll state. Each scene exposes a simple consume-state interface rather than listening to scroll events directly.
+**State ownership**: Issue #2 (Narrative Scroll & Motion System) is the single source of truth for scroll-driven narrative state. Three.js scenes must react to state changes broadcast by the scroll system — they must not independently manage, derive, or compete with scroll state. Each scene exposes a simple consume-state interface rather than listening to scroll events directly.
 
 ## Acceptance criteria
 
@@ -22,13 +22,14 @@ Add Three.js as a dependency. Each scene must have a fallback for WebGL-unavaila
 - [ ] Hero scene responds subtly to cursor movement
 - [ ] Caso de estudio scene morphs visual state as the user scrolls through each of the four stages
 - [ ] Footer scene renders with slow breathing animation
-- [ ] All three scenes mount into stable selectors prepared by the Foundation slice
+- [ ] All three scenes mount into stable selectors prepared by the Foundation issue
 - [ ] All three scenes clean up on page navigation / unmount (no GPU memory leaks)
 - [ ] WebGL-unavailable browsers show graceful fallback (not a blank broken canvas)
 - [ ] 60 FPS maintained during all scenes
 - [ ] Scenes are split into separate modules with no shared mutable state
-- [ ] Three.js scenes consume state from a single source (Slice 3's scroll system), not from independent scroll listeners
+- [ ] Three.js scenes consume state from Issue #2's scroll system, not from independent scroll listeners
 
 ## Blocked by
 
 - `.scratch/product-engineer-portfolio/issues/01-foundation-and-content-shell.md`
+- `.scratch/product-engineer-portfolio/issues/02-narrative-scroll-and-motion-system.md`

@@ -1,0 +1,98 @@
+<section id="como-trabajo">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Modelo de ejecución</span>
+        <h2>Cómo trabajo</h2>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="tstep">
+        <div class="tstep-num">01</div>
+        <h3>Descubrir</h3>
+        <p>
+          Entiendo los objetivos del negocio, los usuarios y las restricciones
+          del proyecto.
+        </p>
+      </div>
+      <div class="tstep">
+        <div class="tstep-num">02</div>
+        <h3>Estrategia</h3>
+        <p>Defino el alcance, las prioridades y el camino de ejecución.</p>
+      </div>
+      <div class="tstep">
+        <div class="tstep-num">03</div>
+        <h3>Construir</h3>
+        <p>Entrego un producto funcional y de alta calidad rápidamente.</p>
+      </div>
+      <div class="tstep">
+        <div class="tstep-num">04</div>
+        <h3>Mejorar</h3>
+        <p>Itero basándome en el uso real y la retroalimentación.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #como-trabajo {
+    padding: var(--space-12) 0;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--space-10);
+    gap: var(--space-6);
+    flex-wrap: wrap;
+  }
+  .section-head h2 {
+    font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+    max-width: 16ch;
+  }
+  .section-head .eyebrow {
+    margin-bottom: var(--space-3);
+    display: block;
+  }
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-8);
+  }
+  .tstep {
+    padding-top: var(--space-6);
+    border-top: 3px solid var(--color-jade);
+  }
+  .tstep:nth-child(2),
+  .tstep:nth-child(4) {
+    border-top-color: var(--color-salmon-accessible);
+  }
+  .tstep-num {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-5);
+    display: block;
+  }
+  .tstep h3 {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-3);
+  }
+  .tstep p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    line-height: 1.65;
+    max-width: 26ch;
+  }
+  @media (max-width: 860px) {
+    .timeline {
+      grid-template-columns: 1fr;
+      row-gap: var(--space-8);
+    }
+  }
+</style>
