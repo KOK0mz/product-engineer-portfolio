@@ -15,7 +15,7 @@
 
     <div class="cs-layout">
       <div class="cs-steps">
-        <div class="cs-step" data-stage="1">
+        <div class="cs-step" data-animate data-stage="1">
           <span class="cs-step-num">01</span>
           <div>
             <span class="cs-tag">Estrategia</span>
@@ -26,7 +26,7 @@
             </p>
             <span class="cs-tool">Excalidraw</span>
             <!-- Reemplazar por captura o clip corto real de la sesión de Excalidraw -->
-            <div class="cs-media media-frame">
+            <div class="cs-media media-frame interactive-card">
               <div class="media-frame-bar">
                 <span></span><span></span><span></span>
               </div>
@@ -37,7 +37,7 @@
           </div>
         </div>
 
-        <div class="cs-step" data-stage="2">
+        <div class="cs-step" data-animate data-stage="2">
           <span class="cs-step-num">02</span>
           <div>
             <span class="cs-tag">Diseño</span>
@@ -48,7 +48,7 @@
             </p>
             <span class="cs-tool">Figma</span>
             <!-- Reemplazar por captura o clip corto real de los componentes en Figma -->
-            <div class="cs-media media-frame">
+            <div class="cs-media media-frame interactive-card">
               <div class="media-frame-bar">
                 <span></span><span></span><span></span>
               </div>
@@ -59,7 +59,7 @@
           </div>
         </div>
 
-        <div class="cs-step" data-stage="3">
+        <div class="cs-step" data-animate data-stage="3">
           <span class="cs-step-num">03</span>
           <div>
             <span class="cs-tag">Build de validación</span>
@@ -69,7 +69,7 @@
               cobra vida para probar las hipótesis iniciales.
             </p>
             <!-- Reemplazar por video corto real del MVP en uso -->
-            <div class="cs-media media-frame">
+            <div class="cs-media media-frame interactive-card">
               <div class="media-frame-bar">
                 <span></span><span></span><span></span>
               </div>
@@ -80,7 +80,7 @@
           </div>
         </div>
 
-        <div class="cs-step" data-stage="4">
+        <div class="cs-step" data-animate data-stage="4">
           <span class="cs-step-num">04</span>
           <div>
             <span class="cs-tag">Evolución</span>
@@ -90,7 +90,7 @@
               madura con retroalimentación genuina.
             </p>
             <!-- Reemplazar por video corto real del producto actual en uso -->
-            <div class="cs-media media-frame">
+            <div class="cs-media media-frame interactive-card">
               <div class="media-frame-bar">
                 <span></span><span></span><span></span>
               </div>
@@ -113,7 +113,7 @@
         contexto de negocio.
       </p>
       <!-- Reemplazar por una captura real o video corto de la landing al portar a Astro -->
-      <div class="media-frame">
+      <div class="media-frame interactive-card">
         <div class="media-frame-bar">
           <span></span><span></span><span></span>
         </div>
@@ -144,6 +144,10 @@
     grid-template-columns: 1fr 1fr;
     gap: var(--space-10);
     align-items: start;
+  }
+  .cs-scene-wrap {
+    position: sticky;
+    top: 80px;
   }
   .cs-steps {
     display: flex;
